@@ -27,5 +27,5 @@
     - [Shell vs. Editor](https://youtu.be/Y6J8I056Ffw)
     - [Python vs. Math](https://youtu.be/F-_PKUUM-qY)
     - [Bindings](https://youtu.be/EFCdr_43qmU)
-- In the Python interpreted, type everything that the lecturer types into
+- In the Python interpreter, type everything that the lecturer types into
     your own Python interpreter. 
