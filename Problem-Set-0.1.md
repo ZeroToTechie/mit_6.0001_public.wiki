@@ -7,7 +7,17 @@
     comfortable opening your terminal and add it to a quick launch area like
     the OSX Dock.
 - In your terminal, run the Python shell. In OSX this would look like:
+
         $ python3
+
+    Observe the _prompt_ in the Python interpreter: it will typically look
+    like this:
+
+        >>>  
+
+    Get used to looking at that prompt and take it as an indication that you
+    can type in code and that Python will try to execute what you type in
+    and print out results or errors.
 
 ## Try some things out in the Python interpreter
 
